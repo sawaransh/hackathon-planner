@@ -1,4 +1,8 @@
 {
-  "registered": {},
-  "updatedAt": null
+  "registered": {
+    "b": true,
+    "cl": true,
+    "cx": true
+  },
+  "updatedAt": "2026-12-22T00:00:00.000Z"
 }
